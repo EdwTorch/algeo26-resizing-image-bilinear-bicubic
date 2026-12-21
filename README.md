@@ -1,0 +1,1 @@
+# algeo26-resizing-image-bilinear-bicubic
